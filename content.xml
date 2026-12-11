@@ -1,0 +1,1447 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>zen</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20261021143324MQ1Q2V</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20261021143324JJJX1T</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.6</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>SEGURIDA Y PRIVACIDAD EN LA COMUNICACIÓN </value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>zen</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.6</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1796948764921</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScore</key>
+    <value>5</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScoreEveryActivity</key>
+    <value>false</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>186b4778-88b5-4cf4-9aa7-64771b0e6033</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>INTRODUCCIÓN</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>INTRODUCCIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>INTRODUCCIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>INTRODUCCIÓN</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>186b4778-88b5-4cf4-9aa7-64771b0e6033</odePageId>
+      <odeBlockId>block-mvik0mer-3odzqpks3</odeBlockId>
+      <blockName></blockName>
+      <iconName>book</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>186b4778-88b5-4cf4-9aa7-64771b0e6033</odePageId>
+          <odeBlockId>block-mvik0mer-3odzqpks3</odeBlockId>
+          <odeIdeviceId>idevice-1792613875058-cwixhn4po</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Introducción</strong><br />Hoy casi todas nuestras actividades dependen de la información. En México, la ENDUTIH 2024 estimó 100.2 millones de personas usuarias de internet, equivalentes al 83.1 % de la población de seis años y más (INEGI, 2025a). Las tecnologías de la información y la comunicación (TIC) facilitan estudiar, trabajar y comunicarnos, pero también aumentan los riesgos: mientras más circula la información, más expuesta está a ser interceptada, alterada o usada sin autorización.</p>
+<p>Por ello, la seguridad de la información, que protege la confidencialidad, la integridad y la disponibilidad de los datos, y la privacidad, que protege el derecho de las personas a decidir sobre sus datos personales, son temas fundamentales para cualquier usuario.</p>
+<p>Este proyecto aborda el tema de lo general a lo particular: primero explica qué es la información y por qué es valiosa; después analiza la seguridad, la privacidad y las amenazas actuales; y finalmente se centra en la comunicación digital, sus riesgos, las herramientas para protegerla, el marco legal vigente en México y las buenas prácticas.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1792613875058-cwixhn4po","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Introducción</strong><br />Hoy casi todas nuestras actividades dependen de la información. En México, la ENDUTIH 2024 estimó 100.2 millones de personas usuarias de internet, equivalentes al 83.1 % de la población de seis años y más (INEGI, 2025a). Las tecnologías de la información y la comunicación (TIC) facilitan estudiar, trabajar y comunicarnos, pero también aumentan los riesgos: mientras más circula la información, más expuesta está a ser interceptada, alterada o usada sin autorización.</p>\n<p>Por ello, la seguridad de la información, que protege la confidencialidad, la integridad y la disponibilidad de los datos, y la privacidad, que protege el derecho de las personas a decidir sobre sus datos personales, son temas fundamentales para cualquier usuario.</p>\n<p>Este proyecto aborda el tema de lo general a lo particular: primero explica qué es la información y por qué es valiosa; después analiza la seguridad, la privacidad y las amenazas actuales; y finalmente se centra en la comunicación digital, sus riesgos, las herramientas para protegerla, el marco legal vigente en México y las buenas prácticas.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mvik8t8r-8hajvzx7i</odePageId>
+  <odeParentPageId>186b4778-88b5-4cf4-9aa7-64771b0e6033</odeParentPageId>
+  <pageName>OBJETIVOS</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>OBJETIVOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>OBJETIVOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>OBJETIVOS</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mvik8t8r-8hajvzx7i</odePageId>
+      <odeBlockId>block-mvikdog4-qhjd2wofg</odeBlockId>
+      <blockName></blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mvik8t8r-8hajvzx7i</odePageId>
+          <odeBlockId>block-mvikdog4-qhjd2wofg</odeBlockId>
+          <odeIdeviceId>idevice-1792614484226-rwn8z81en</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Objetivo general</strong><br />Analizar los conceptos de seguridad y privacidad de la información, desde sus fundamentos hasta su aplicación en la comunicación digital, para adoptar prácticas que protejan los datos personales en el uso de las TIC.</p>
+<p><strong>Objetivos específicos</strong></p>
+<ol>
+<li>Explicar qué es la información, por qué es un activo valioso y cuáles son los principios de la seguridad de la información (confidencialidad, integridad y disponibilidad).</li>
+<li>Distinguir entre seguridad y privacidad, e identificar las principales amenazas actuales de la ciberseguridad, como el phishing, el ransomware y la ingeniería social.</li>
+<li>Reconocer los riesgos en la comunicación digital y las herramientas que permiten comunicarse de forma segura (cifrado, autenticación multifactor, gestores de contraseñas y otras).</li>
+<li>Proponer buenas prácticas, considerando el marco legal vigente en México, para proteger la información y la privacidad en la comunicación diaria.</li>
+</ol>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1792614484226-rwn8z81en","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Objetivo general</strong><br />Analizar los conceptos de seguridad y privacidad de la información, desde sus fundamentos hasta su aplicación en la comunicación digital, para adoptar prácticas que protejan los datos personales en el uso de las TIC.</p>\n<p><strong>Objetivos específicos</strong></p>\n<ol>\n<li>Explicar qué es la información, por qué es un activo valioso y cuáles son los principios de la seguridad de la información (confidencialidad, integridad y disponibilidad).</li>\n<li>Distinguir entre seguridad y privacidad, e identificar las principales amenazas actuales de la ciberseguridad, como el phishing, el ransomware y la ingeniería social.</li>\n<li>Reconocer los riesgos en la comunicación digital y las herramientas que permiten comunicarse de forma segura (cifrado, autenticación multifactor, gestores de contraseñas y otras).</li>\n<li>Proponer buenas prácticas, considerando el marco legal vigente en México, para proteger la información y la privacidad en la comunicación diaria.</li>\n</ol>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mvsj1a9u-r1es1un7s</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>DESARROLLO</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>DESARROLLO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>DESARROLLO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mvsj1a9u-r1es1un7s</odePageId>
+      <odeBlockId>block-mw2kkmbm-jg7g5o84m</odeBlockId>
+      <blockName></blockName>
+      <iconName>mi-android_wifi_3_bar_lock</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mvsj1a9u-r1es1un7s</odePageId>
+          <odeBlockId>block-mw2kkmbm-jg7g5o84m</odeBlockId>
+          <odeIdeviceId>idevice-1793824131584-tj6l9oc5t</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0g-EvSwM4phwR5UOzNE9jctPQoGrqPrRqbjWz4NY4KQ&amp;s=10" width="576" height="528" alt="imagen" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1793824131584-tj6l9oc5t","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0g-EvSwM4phwR5UOzNE9jctPQoGrqPrRqbjWz4NY4KQ&amp;s=10\" width=\"576\" height=\"528\" alt=\"imagen\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mvsj21l8-obakqdoov</odePageId>
+  <odeParentPageId>page-mvsj1a9u-r1es1un7s</odeParentPageId>
+  <pageName>LA INFORMACIÓN COMO ACTIVO</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>LA INFORMACIÓN COMO ACTIVO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>LA INFORMACIÓN COMO ACTIVO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mvsj21l8-obakqdoov</odePageId>
+      <odeBlockId>block-mvsj27li-pdecznb3w</odeBlockId>
+      <blockName></blockName>
+      <iconName>mi-article_person</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mvsj21l8-obakqdoov</odePageId>
+          <odeBlockId>block-mvsj27li-pdecznb3w</odeBlockId>
+          <odeIdeviceId>idevice-1793216931315-0pf1dff6y</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Un dato es un hecho aislado (por ejemplo, "17" o "Ana"). La información es el conjunto de datos organizados que tienen significado ("Ana tiene 17 años"). El conocimiento es la información interpretada y aplicada para tomar decisiones. Esta escalera (dato, información, conocimiento) ayuda a entender por qué los datos, en apariencia simples, pueden volverse valiosos cuando se procesan.</p>
+<p>Un activo es algo que tiene valor y conviene proteger. La información lo es porque tiene valor económico (las empresas toman decisiones con base en datos), valor personal (identidad, fotos, conversaciones, datos bancarios) y valor institucional (escuelas, hospitales y gobiernos dependen de información confiable).</p>
+<p>Las TIC permiten crear, almacenar, procesar y transmitir información de forma masiva. Esa es su gran ventaja, pero también su riesgo: cada paso del recorrido de un mensaje es una oportunidad de protegerlo o de que alguien lo vulnere.</p>
+<p> <img src="https://a-doc.es/web/wp-content/uploads/2013/10/server.jpg" width="400" height="299" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1793216931315-0pf1dff6y","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Un dato es un hecho aislado (por ejemplo, \"17\" o \"Ana\"). La información es el conjunto de datos organizados que tienen significado (\"Ana tiene 17 años\"). El conocimiento es la información interpretada y aplicada para tomar decisiones. Esta escalera (dato, información, conocimiento) ayuda a entender por qué los datos, en apariencia simples, pueden volverse valiosos cuando se procesan.</p>\n<p>Un activo es algo que tiene valor y conviene proteger. La información lo es porque tiene valor económico (las empresas toman decisiones con base en datos), valor personal (identidad, fotos, conversaciones, datos bancarios) y valor institucional (escuelas, hospitales y gobiernos dependen de información confiable).</p>\n<p>Las TIC permiten crear, almacenar, procesar y transmitir información de forma masiva. Esa es su gran ventaja, pero también su riesgo: cada paso del recorrido de un mensaje es una oportunidad de protegerlo o de que alguien lo vulnere.</p>\n<p> <img src=\"https://a-doc.es/web/wp-content/uploads/2013/10/server.jpg\" width=\"400\" height=\"299\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mvsj6a7p-e0gjke6un</odePageId>
+  <odeParentPageId>page-mvsj1a9u-r1es1un7s</odeParentPageId>
+  <pageName>SEGURIDAD DE LA INFORMACIÓN</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>SEGURIDAD DE LA INFORMACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>SEGURIDAD DE LA INFORMACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mvsj6a7p-e0gjke6un</odePageId>
+      <odeBlockId>block-mvsjjzmi-b79rxqhoq</odeBlockId>
+      <blockName></blockName>
+      <iconName>present</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mvsj6a7p-e0gjke6un</odePageId>
+          <odeBlockId>block-mvsjjzmi-b79rxqhoq</odeBlockId>
+          <odeIdeviceId>idevice-1793217760792-pfpooxfpm</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La seguridad de la información es el conjunto de medidas que protegen la información, sin importar su formato. Se apoya en tres principios conocidos como la tríada CID:</p>
+<p>Confidencialidad: solo las personas autorizadas pueden acceder a la información.<br />Integridad: la información se mantiene exacta y no se altera sin autorización.<br />Disponibilidad: la información y los sistemas están accesibles cuando se necesitan.<br />Estos tres principios son la base de marcos de referencia actuales como el Marco de Ciberseguridad del NIST en su versión 2.0, publicada el 26 de febrero de 2024, que organiza sus controles para proteger la confidencialidad, la integridad y la disponibilidad de la información (Secureframe, 2024).</p>
+<p>Las medidas de seguridad suelen clasificarse en administrativas (políticas, capacitación), técnicas (contraseñas, cifrado, antivirus) y físicas (acceso a equipos y espacios). Esta misma clasificación aparece en la legislación mexicana, que obliga a quienes manejan datos personales a establecer medidas de estos tres tipos (Cámara de Diputados, 2025, art. 18). </p>
+<p><img src="https://ayudaleyprotecciondatos.es/wp-content/uploads/2020/07/OBJETIVOS-DE-LA-SEGURIDAD-DE-LA-INFORMACI%C3%93N.png" width="899" height="456" alt="" /><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1793217760792-pfpooxfpm","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La seguridad de la información es el conjunto de medidas que protegen la información, sin importar su formato. Se apoya en tres principios conocidos como la tríada CID:</p>\n<p>Confidencialidad: solo las personas autorizadas pueden acceder a la información.<br />Integridad: la información se mantiene exacta y no se altera sin autorización.<br />Disponibilidad: la información y los sistemas están accesibles cuando se necesitan.<br />Estos tres principios son la base de marcos de referencia actuales como el Marco de Ciberseguridad del NIST en su versión 2.0, publicada el 26 de febrero de 2024, que organiza sus controles para proteger la confidencialidad, la integridad y la disponibilidad de la información (Secureframe, 2024).</p>\n<p>Las medidas de seguridad suelen clasificarse en administrativas (políticas, capacitación), técnicas (contraseñas, cifrado, antivirus) y físicas (acceso a equipos y espacios). Esta misma clasificación aparece en la legislación mexicana, que obliga a quienes manejan datos personales a establecer medidas de estos tres tipos (Cámara de Diputados, 2025, art. 18). </p>\n<p><img src=\"https://ayudaleyprotecciondatos.es/wp-content/uploads/2020/07/OBJETIVOS-DE-LA-SEGURIDAD-DE-LA-INFORMACI%C3%93N.png\" width=\"899\" height=\"456\" alt=\"\" /><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mvsjldeu-5nvporlhh</odePageId>
+  <odeParentPageId>page-mvsj1a9u-r1es1un7s</odeParentPageId>
+  <pageName>PRIVACIDAD Y DATOS PERSONALES </pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRIVACIDAD Y DATOS PERSONALES </value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRIVACIDAD Y DATOS PERSONALES </value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mvsjldeu-5nvporlhh</odePageId>
+      <odeBlockId>block-mvsjln7c-3ukdqlmu3</odeBlockId>
+      <blockName></blockName>
+      <iconName>mi-cards_stack</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mvsjldeu-5nvporlhh</odePageId>
+          <odeBlockId>block-mvsjln7c-3ukdqlmu3</odeBlockId>
+          <odeIdeviceId>idevice-1793217838007-yhu5khmtc</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEmeRVuvKmhop0NrEE_f_MCZu0utLesdyiQ2XmgbRBYFeN6zf85LzxDJT2&amp;s=10" width="654" height="469" alt="" />La privacidad se refiere al derecho de las personas a decidir qué información comparten, con quién y para qué. La ley mexicana lo expresa como el derecho a la autodeterminación informativa (Cámara de Diputados, 2025, art. 1).</p>
+<p>Según la Ley Federal de Protección de Datos Personales en Posesión de los Particulares:</p>
+<p>Datos personales son cualquier información concerniente a una persona identificada o identificable.<br />Datos personales sensibles son aquellos que afectan la esfera más íntima de la persona o cuyo mal uso puede generar discriminación o un riesgo grave; por ejemplo, los que revelan origen racial o étnico, estado de salud, información genética, creencias religiosas o morales, opiniones políticas y preferencia sexual (Cámara de Diputados, 2025, art. 2).<br />Diferencia clave: la seguridad protege la información contra accesos y alteraciones no autorizados; la privacidad se ocupa de que los datos personales se usen de forma adecuada y con consentimiento. Se complementan, pero no son lo mismo: una empresa puede tener sistemas muy seguros y aun así usar tus datos para fines que no autorizaste.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1793217838007-yhu5khmtc","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEmeRVuvKmhop0NrEE_f_MCZu0utLesdyiQ2XmgbRBYFeN6zf85LzxDJT2&amp;s=10\" width=\"654\" height=\"469\" alt=\"\" />La privacidad se refiere al derecho de las personas a decidir qué información comparten, con quién y para qué. La ley mexicana lo expresa como el derecho a la autodeterminación informativa (Cámara de Diputados, 2025, art. 1).</p>\n<p>Según la Ley Federal de Protección de Datos Personales en Posesión de los Particulares:</p>\n<p>Datos personales son cualquier información concerniente a una persona identificada o identificable.<br />Datos personales sensibles son aquellos que afectan la esfera más íntima de la persona o cuyo mal uso puede generar discriminación o un riesgo grave; por ejemplo, los que revelan origen racial o étnico, estado de salud, información genética, creencias religiosas o morales, opiniones políticas y preferencia sexual (Cámara de Diputados, 2025, art. 2).<br />Diferencia clave: la seguridad protege la información contra accesos y alteraciones no autorizados; la privacidad se ocupa de que los datos personales se usen de forma adecuada y con consentimiento. Se complementan, pero no son lo mismo: una empresa puede tener sistemas muy seguros y aun así usar tus datos para fines que no autorizaste.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mvsjmutt-ww14b10qq</odePageId>
+  <odeParentPageId>page-mvsj1a9u-r1es1un7s</odeParentPageId>
+  <pageName>CIBERSEGURIDAD Y AMENAZAS ACTUALES</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CIBERSEGURIDAD Y AMENAZAS ACTUALES</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CIBERSEGURIDAD Y AMENAZAS ACTUALES</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>CIBERSEGURIDAD Y AMENAZAS ACTUALES</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mvsjmutt-ww14b10qq</odePageId>
+      <odeBlockId>block-mvsjofyr-2av9he95s</odeBlockId>
+      <blockName></blockName>
+      <iconName>mi-android_wifi_3_bar_alert</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mvsjmutt-ww14b10qq</odePageId>
+          <odeBlockId>block-mvsjofyr-2av9he95s</odeBlockId>
+          <odeIdeviceId>idevice-1793217968594-1cu649hsd</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La ciberseguridad protege los sistemas, redes y la información en el entorno digital. Para conocer las amenazas actuales conviene revisar informes recientes. La Agencia de la Unión Europea para la Ciberseguridad (ENISA) analizó 4 875 incidentes ocurridos entre julio de 2024 y junio de 2025 y encontró que (ENISA, 2025; Infosecurity Magazine, 2025; Freevacy, 2025):</p>
+<p>El ransomware (software que secuestra los datos y exige un pago) fue la amenaza de mayor impacto.<br />El phishing (mensajes falsos que engañan para robar datos o instalar malware) fue la principal vía de entrada de los ataques, con alrededor del 60 % de los casos observados.<br />El informe señala que la inteligencia artificial ayuda a los atacantes a escalar y perfeccionar sus campañas; se reporta que, a inicios de 2025, el phishing apoyado en IA representaba más del 80 % de la actividad de ingeniería social a nivel mundial.<br />De ahí se desprende una idea importante: muchos ataques no vencen a la tecnología, sino a las personas. A esto se le llama ingeniería social: manipular psicológicamente a alguien para que entregue información o realice una acción insegura.</p>
+<p>Otras amenazas frecuentes son el malware en general (virus, troyanos, spyware), el robo de contraseñas y los ataques de denegación de servicio (DDoS), que buscan dejar un servicio sin disponibilidad.</p>
+<p><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIFFh3a79w1fhJS49vZgf7Os0giLAApVrUEI69XMWJDQ&amp;s=10" width="678" height="452" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1793217968594-1cu649hsd","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La ciberseguridad protege los sistemas, redes y la información en el entorno digital. Para conocer las amenazas actuales conviene revisar informes recientes. La Agencia de la Unión Europea para la Ciberseguridad (ENISA) analizó 4 875 incidentes ocurridos entre julio de 2024 y junio de 2025 y encontró que (ENISA, 2025; Infosecurity Magazine, 2025; Freevacy, 2025):</p>\n<p>El ransomware (software que secuestra los datos y exige un pago) fue la amenaza de mayor impacto.<br />El phishing (mensajes falsos que engañan para robar datos o instalar malware) fue la principal vía de entrada de los ataques, con alrededor del 60 % de los casos observados.<br />El informe señala que la inteligencia artificial ayuda a los atacantes a escalar y perfeccionar sus campañas; se reporta que, a inicios de 2025, el phishing apoyado en IA representaba más del 80 % de la actividad de ingeniería social a nivel mundial.<br />De ahí se desprende una idea importante: muchos ataques no vencen a la tecnología, sino a las personas. A esto se le llama ingeniería social: manipular psicológicamente a alguien para que entregue información o realice una acción insegura.</p>\n<p>Otras amenazas frecuentes son el malware en general (virus, troyanos, spyware), el robo de contraseñas y los ataques de denegación de servicio (DDoS), que buscan dejar un servicio sin disponibilidad.</p>\n<p><img src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIFFh3a79w1fhJS49vZgf7Os0giLAApVrUEI69XMWJDQ&amp;s=10\" width=\"678\" height=\"452\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mvsjqhzs-whasmg0h8</odePageId>
+  <odeParentPageId>page-mvsj1a9u-r1es1un7s</odeParentPageId>
+  <pageName>LA COMUNICACIÓN DIGITAL Y SUS RIESGOS</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>LA COMUNICACIÓN DIGITAL Y SUS RIESGOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>LA COMUNICACIÓN DIGITAL Y SUS RIESGOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mvsjqhzs-whasmg0h8</odePageId>
+      <odeBlockId>block-mvsjr8t6-phistaoz1</odeBlockId>
+      <blockName></blockName>
+      <iconName>mi-communication</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mvsjqhzs-whasmg0h8</odePageId>
+          <odeBlockId>block-mvsjr8t6-phistaoz1</odeBlockId>
+          <odeIdeviceId>idevice-1793218099290-s93pab9ef</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Toda comunicación tiene un emisor, un receptor, un mensaje, un canal, un código y un contexto. En la comunicación digital, cada elemento puede ser un punto débil:</p>
+<p>Interceptación: alguien capta el mensaje mientras viaja por el canal. La agencia de ciberseguridad de Estados Unidos (CISA) advierte que los mensajes SMS no están cifrados y pueden ser leídos si se interceptan en la red del proveedor de telefonía (CISA, 2024a).<br />Suplantación de identidad: alguien se hace pasar por el emisor o el receptor. Un ejemplo es el SIM swapping, en el que se toma control de un número telefónico; CISA recomienda proteger la cuenta con el operador mediante un PIN (CISA, 2024a).<br />Alteración del mensaje: el contenido se modifica antes de llegar al receptor, lo que afecta la integridad.<br />Redes inseguras: las redes Wi-Fi públicas facilitan que otras personas observen o manipulen el tráfico.<br />Recolección de datos: aplicaciones y plataformas pueden almacenar datos y metadatos (con quién, cuándo y desde dónde nos comunicamos), aun cuando el contenido esté protegido.</p>
+<p><img src="https://examtimeassets.s3.amazonaws.com/uploads/media/image/20012841/desktop_82be03e9-7c7e-4994-b410-081a9bd0c474.jpg" width="1235" height="1235" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1793218099290-s93pab9ef","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Toda comunicación tiene un emisor, un receptor, un mensaje, un canal, un código y un contexto. En la comunicación digital, cada elemento puede ser un punto débil:</p>\n<p>Interceptación: alguien capta el mensaje mientras viaja por el canal. La agencia de ciberseguridad de Estados Unidos (CISA) advierte que los mensajes SMS no están cifrados y pueden ser leídos si se interceptan en la red del proveedor de telefonía (CISA, 2024a).<br />Suplantación de identidad: alguien se hace pasar por el emisor o el receptor. Un ejemplo es el SIM swapping, en el que se toma control de un número telefónico; CISA recomienda proteger la cuenta con el operador mediante un PIN (CISA, 2024a).<br />Alteración del mensaje: el contenido se modifica antes de llegar al receptor, lo que afecta la integridad.<br />Redes inseguras: las redes Wi-Fi públicas facilitan que otras personas observen o manipulen el tráfico.<br />Recolección de datos: aplicaciones y plataformas pueden almacenar datos y metadatos (con quién, cuándo y desde dónde nos comunicamos), aun cuando el contenido esté protegido.</p>\n<p><img src=\"https://examtimeassets.s3.amazonaws.com/uploads/media/image/20012841/desktop_82be03e9-7c7e-4994-b410-081a9bd0c474.jpg\" width=\"1235\" height=\"1235\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mvsjs5f1-4364w6b5d</odePageId>
+  <odeParentPageId>page-mvsj1a9u-r1es1un7s</odeParentPageId>
+  <pageName>HERRAMIENTAS PARA COMUNICARSE DE FORMA SEGURA</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>HERRAMIENTAS PARA COMUNICARSE DE FORMA SEGURA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>HERRAMIENTAS PARA COMUNICARSE DE FORMA SEGURA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mvsjs5f1-4364w6b5d</odePageId>
+      <odeBlockId>block-mvsjt4u6-kzlx4rh7k</odeBlockId>
+      <blockName></blockName>
+      <iconName>mi-check_circle</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mvsjs5f1-4364w6b5d</odePageId>
+          <odeBlockId>block-mvsjt4u6-kzlx4rh7k</odeBlockId>
+          <odeIdeviceId>idevice-1793218187453-jeyxtj8qn</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Cifrado de extremo a extremo: solo emisor y receptor pueden leer el mensaje. CISA recomienda usar únicamente comunicaciones cifradas de extremo a extremo y menciona aplicaciones como Signal como ejemplo (CISA, 2024a).<br />Autenticación multifactor (MFA): añade una segunda verificación al iniciar sesión. CISA indica que la MFA por SMS es la menos recomendable y que la autenticación FIDO (llaves de seguridad o passkeys) es resistente al phishing (CISA, 2024a).<br />Contraseñas largas, únicas y gestores de contraseñas: evitan que una contraseña robada abra varias cuentas (CISA y NCA, 2024).<br />Actualizaciones de software: corrigen fallas que los atacantes aprovechan; conviene activar las actualizaciones automáticas (CISA y NCA, 2024).<br />HTTPS: protege la comunicación entre el navegador y un sitio web; se reconoce por el candado y las letras https en la dirección.<br />VPN: crea un túnel cifrado para la conexión, útil sobre todo en redes públicas, aunque no protege contra el phishing ni vuelve anónima a la persona.<br />Firma digital: permite comprobar la identidad de quien envía un documento y que este no fue alterado.</p>
+<p><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgEGbneF1eW-JBU2tynYB1YBwDN9fZYPTgNGyP4ehhLu7Pry7643FUQB8&amp;s=10" width="774" height="396" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1793218187453-jeyxtj8qn","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Cifrado de extremo a extremo: solo emisor y receptor pueden leer el mensaje. CISA recomienda usar únicamente comunicaciones cifradas de extremo a extremo y menciona aplicaciones como Signal como ejemplo (CISA, 2024a).<br />Autenticación multifactor (MFA): añade una segunda verificación al iniciar sesión. CISA indica que la MFA por SMS es la menos recomendable y que la autenticación FIDO (llaves de seguridad o passkeys) es resistente al phishing (CISA, 2024a).<br />Contraseñas largas, únicas y gestores de contraseñas: evitan que una contraseña robada abra varias cuentas (CISA y NCA, 2024).<br />Actualizaciones de software: corrigen fallas que los atacantes aprovechan; conviene activar las actualizaciones automáticas (CISA y NCA, 2024).<br />HTTPS: protege la comunicación entre el navegador y un sitio web; se reconoce por el candado y las letras https en la dirección.<br />VPN: crea un túnel cifrado para la conexión, útil sobre todo en redes públicas, aunque no protege contra el phishing ni vuelve anónima a la persona.<br />Firma digital: permite comprobar la identidad de quien envía un documento y que este no fue alterado.</p>\n<p><img src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgEGbneF1eW-JBU2tynYB1YBwDN9fZYPTgNGyP4ehhLu7Pry7643FUQB8&amp;s=10\" width=\"774\" height=\"396\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mvsju1kl-bg1tveoy8</odePageId>
+  <odeParentPageId>page-mvsj1a9u-r1es1un7s</odeParentPageId>
+  <pageName>SEGURIDAD Y PRIVACIDAD EN MEDIOS ESPECIFICOS</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>SEGURIDAD Y PRIVACIDAD EN MEDIOS ESPECIFICOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>SEGURIDAD Y PRIVACIDAD EN MEDIOS ESPECIFICOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mvsju1kl-bg1tveoy8</odePageId>
+      <odeBlockId>block-mvsjugzf-9ba5weyth</odeBlockId>
+      <blockName></blockName>
+      <iconName>mi-account_tree</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mvsju1kl-bg1tveoy8</odePageId>
+          <odeBlockId>block-mvsjugzf-9ba5weyth</odeBlockId>
+          <odeIdeviceId>idevice-1793218249851-fqn1jaqmt</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Correo electrónico: es la vía más común del phishing. Se recomienda desconfiar de mensajes con lenguaje alarmante u ofertas demasiado buenas, no abrir enlaces ni adjuntos sospechosos, y reportar y borrar el mensaje (CISA y NCA, 2024).<br />Mensajería instantánea: elegir aplicaciones con cifrado de extremo a extremo, activar la verificación en dos pasos y revisar los permisos de la aplicación.<br />Redes sociales: configurar quién puede ver las publicaciones y evitar compartir ubicación, documentos o datos sensibles. El riesgo no es solo técnico: según el INEGI, en 2024 el 21.0 % de la población usuaria de internet de 12 años y más vivió alguna situación de ciberacoso (INEGI, 2025b).<br />Videollamadas: usar contraseña o sala de espera, controlar quién entra y no compartir los enlaces de reunión de forma pública.</p>
+<p><img src="https://www.gob.mx/cms/uploads/document/main_image/96165/Banner_para_carrusel_Avisos_de_Privacidad-03.jpg" width="759" height="542" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1793218249851-fqn1jaqmt","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Correo electrónico: es la vía más común del phishing. Se recomienda desconfiar de mensajes con lenguaje alarmante u ofertas demasiado buenas, no abrir enlaces ni adjuntos sospechosos, y reportar y borrar el mensaje (CISA y NCA, 2024).<br />Mensajería instantánea: elegir aplicaciones con cifrado de extremo a extremo, activar la verificación en dos pasos y revisar los permisos de la aplicación.<br />Redes sociales: configurar quién puede ver las publicaciones y evitar compartir ubicación, documentos o datos sensibles. El riesgo no es solo técnico: según el INEGI, en 2024 el 21.0 % de la población usuaria de internet de 12 años y más vivió alguna situación de ciberacoso (INEGI, 2025b).<br />Videollamadas: usar contraseña o sala de espera, controlar quién entra y no compartir los enlaces de reunión de forma pública.</p>\n<p><img src=\"https://www.gob.mx/cms/uploads/document/main_image/96165/Banner_para_carrusel_Avisos_de_Privacidad-03.jpg\" width=\"759\" height=\"542\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mvsjw6db-qckc1yq5g</odePageId>
+  <odeParentPageId>page-mvsj1a9u-r1es1un7s</odeParentPageId>
+  <pageName>MARCO LEGAL EN MÉXICO</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>MARCO LEGAL EN MÉXICO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>MARCO LEGAL EN MÉXICO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mvsjw6db-qckc1yq5g</odePageId>
+      <odeBlockId>block-mvsjwsp6-o10wy4qjq</odeBlockId>
+      <blockName></blockName>
+      <iconName>mi-document_scanner</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mvsjw6db-qckc1yq5g</odePageId>
+          <odeBlockId>block-mvsjwsp6-o10wy4qjq</odeBlockId>
+          <odeIdeviceId>idevice-1793218358345-mzvzka3hv</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El 20 de marzo de 2025 se publicó en el Diario Oficial de la Federación una nueva Ley Federal de Protección de Datos Personales en Posesión de los Particulares, que entró en vigor al día siguiente y abrogó la ley de 2010. Su texto vigente incluye una reforma publicada el 14 de noviembre de 2025 (Cámara de Diputados, 2025). Sus puntos principales son:</p>
+<p>Autoridad: con la nueva ley, las funciones que tenía el INAI en esta materia pasaron a la Secretaría Anticorrupción y Buen Gobierno (EY, 2025; Cámara de Diputados, 2025, art. 2).<br />Principios: licitud, finalidad, lealtad, consentimiento, calidad, proporcionalidad, información y responsabilidad (art. 5).<br />Aviso de privacidad: documento que informa quién trata los datos, cuáles, para qué fines y cómo ejercer los derechos ARCO (arts. 14 y 15).<br />Datos sensibles: su tratamiento requiere consentimiento expreso y por escrito (art. 8).<br />Derechos ARCO: acceso, rectificación, cancelación y oposición. Su ejercicio es gratuito y el responsable debe comunicar su determinación en un máximo de veinte días (arts. 21 a 34).<br />Vulneraciones de seguridad: si afectan de forma significativa los derechos de las personas, el responsable debe informárselo de inmediato (art. 19).<br />Sanciones: multas y, en casos graves, prisión; por ejemplo, de tres meses a tres años a quien, estando autorizado para tratar datos y con ánimo de lucro, provoque una vulneración de seguridad, con penas que se duplican si los datos son sensibles (arts. 59 y 62 a 64).<br />Aclaración importante: esta ley regula a los particulares (empresas y personas que tratan datos con fines comerciales o de divulgación); no aplica a quien guarda datos solo para uso exclusivamente personal (art. 1). Los datos en poder de autoridades y organismos públicos se rigen por otra ley, también expedida en el decreto de marzo de 2025: la Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados.</p>
+<p>A nivel ético, proteger la privacidad también implica respetar la de los demás: no difundir fotos, conversaciones ni datos de otras personas sin su consentimiento.</p>
+<p> </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1793218358345-mzvzka3hv","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El 20 de marzo de 2025 se publicó en el Diario Oficial de la Federación una nueva Ley Federal de Protección de Datos Personales en Posesión de los Particulares, que entró en vigor al día siguiente y abrogó la ley de 2010. Su texto vigente incluye una reforma publicada el 14 de noviembre de 2025 (Cámara de Diputados, 2025). Sus puntos principales son:</p>\n<p>Autoridad: con la nueva ley, las funciones que tenía el INAI en esta materia pasaron a la Secretaría Anticorrupción y Buen Gobierno (EY, 2025; Cámara de Diputados, 2025, art. 2).<br />Principios: licitud, finalidad, lealtad, consentimiento, calidad, proporcionalidad, información y responsabilidad (art. 5).<br />Aviso de privacidad: documento que informa quién trata los datos, cuáles, para qué fines y cómo ejercer los derechos ARCO (arts. 14 y 15).<br />Datos sensibles: su tratamiento requiere consentimiento expreso y por escrito (art. 8).<br />Derechos ARCO: acceso, rectificación, cancelación y oposición. Su ejercicio es gratuito y el responsable debe comunicar su determinación en un máximo de veinte días (arts. 21 a 34).<br />Vulneraciones de seguridad: si afectan de forma significativa los derechos de las personas, el responsable debe informárselo de inmediato (art. 19).<br />Sanciones: multas y, en casos graves, prisión; por ejemplo, de tres meses a tres años a quien, estando autorizado para tratar datos y con ánimo de lucro, provoque una vulneración de seguridad, con penas que se duplican si los datos son sensibles (arts. 59 y 62 a 64).<br />Aclaración importante: esta ley regula a los particulares (empresas y personas que tratan datos con fines comerciales o de divulgación); no aplica a quien guarda datos solo para uso exclusivamente personal (art. 1). Los datos en poder de autoridades y organismos públicos se rigen por otra ley, también expedida en el decreto de marzo de 2025: la Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados.</p>\n<p>A nivel ético, proteger la privacidad también implica respetar la de los demás: no difundir fotos, conversaciones ni datos de otras personas sin su consentimiento.</p>\n<p> </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mvsjxis8-7jf6ajb6q</odePageId>
+  <odeParentPageId>page-mvsj1a9u-r1es1un7s</odeParentPageId>
+  <pageName>BUENAS PRACTICAS</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>BUENAS PRACTICAS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>BUENAS PRACTICAS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mvsjxis8-7jf6ajb6q</odePageId>
+      <odeBlockId>block-mvsjxt9b-kkviueg5h</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mvsjxis8-7jf6ajb6q</odePageId>
+          <odeBlockId>block-mvsjxt9b-kkviueg5h</odeBlockId>
+          <odeIdeviceId>idevice-1793218405726-73eqy3ghh</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>CISA y la Alianza Nacional de Ciberseguridad (NCA) resumen cuatro acciones básicas para cualquier persona: usar contraseñas seguras y un gestor, activar la autenticación multifactor, reconocer y reportar el phishing, y mantener el software actualizado (CISA y NCA, 2024). Con base en lo revisado en este proyecto, se recomienda además:</p>
+<p>Preferir aplicaciones de mensajería con cifrado de extremo a extremo y evitar mensajes SMS para información sensible.<br />No usar SMS como único método de verificación en cuentas importantes; preferir aplicaciones de autenticación o llaves de seguridad.<br />Proteger la línea telefónica con un PIN del operador.<br />Evitar redes Wi-Fi públicas para operaciones sensibles, como las bancarias.<br />Leer el aviso de privacidad y revisar los permisos que se otorgan a las aplicaciones.<br />Desconfiar de mensajes urgentes, ofertas excesivas o solicitudes de datos, y verificar por otro medio antes de responder.<br />Hacer respaldos de la información importante.<br />Ejercer los derechos ARCO cuando se considere que los datos personales se usan de forma indebida.</p>
+<p><img src="https://img.itmastersmag.com/wp-content/uploads/2025/09/17103442/image-1-6.jpg" width="1024" height="1024" alt="" /><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1793218405726-73eqy3ghh","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>CISA y la Alianza Nacional de Ciberseguridad (NCA) resumen cuatro acciones básicas para cualquier persona: usar contraseñas seguras y un gestor, activar la autenticación multifactor, reconocer y reportar el phishing, y mantener el software actualizado (CISA y NCA, 2024). Con base en lo revisado en este proyecto, se recomienda además:</p>\n<p>Preferir aplicaciones de mensajería con cifrado de extremo a extremo y evitar mensajes SMS para información sensible.<br />No usar SMS como único método de verificación en cuentas importantes; preferir aplicaciones de autenticación o llaves de seguridad.<br />Proteger la línea telefónica con un PIN del operador.<br />Evitar redes Wi-Fi públicas para operaciones sensibles, como las bancarias.<br />Leer el aviso de privacidad y revisar los permisos que se otorgan a las aplicaciones.<br />Desconfiar de mensajes urgentes, ofertas excesivas o solicitudes de datos, y verificar por otro medio antes de responder.<br />Hacer respaldos de la información importante.<br />Ejercer los derechos ARCO cuando se considere que los datos personales se usan de forma indebida.</p>\n<p><img src=\"https://img.itmastersmag.com/wp-content/uploads/2025/09/17103442/image-1-6.jpg\" width=\"1024\" height=\"1024\" alt=\"\" /><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mvsjyn91-kspxvpg8q</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>CONCLUSIÓN</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CONCLUSIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CONCLUSIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mvsjyn91-kspxvpg8q</odePageId>
+      <odeBlockId>block-mvsjyy1t-4zefxumql</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mvsjyn91-kspxvpg8q</odePageId>
+          <odeBlockId>block-mvsjyy1t-4zefxumql</odeBlockId>
+          <odeIdeviceId>idevice-1793218458592-rs5urdgdr</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La comunicación digital ofrece enormes ventajas, pero expone la información a riesgos que cambian rápido, como el phishing apoyado en inteligencia artificial y el ransomware. Proteger la información y la privacidad no depende solo de especialistas ni de la tecnología: es una responsabilidad compartida entre las personas usuarias, que deben adoptar buenos hábitos; las empresas, que deben cuidar los datos que reciben; y el Estado, que establece y vigila el marco legal. En México, la nueva ley de 2025 refuerza los derechos de las personas sobre sus datos, pero conocerlos y ejercerlos sigue dependiendo de cada usuario.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1793218458592-rs5urdgdr","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La comunicación digital ofrece enormes ventajas, pero expone la información a riesgos que cambian rápido, como el phishing apoyado en inteligencia artificial y el ransomware. Proteger la información y la privacidad no depende solo de especialistas ni de la tecnología: es una responsabilidad compartida entre las personas usuarias, que deben adoptar buenos hábitos; las empresas, que deben cuidar los datos que reciben; y el Estado, que establece y vigila el marco legal. En México, la nueva ley de 2025 refuerza los derechos de las personas sobre sus datos, pero conocerlos y ejercerlos sigue dependiendo de cada usuario.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mvskgk6m-qpjddae6g</odePageId>
+  <odeParentPageId>page-mvsjyn91-kspxvpg8q</odeParentPageId>
+  <pageName>REFERENCIAS</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>REFERENCIAS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>REFERENCIAS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mvskgk6m-qpjddae6g</odePageId>
+      <odeBlockId>block-mvskgm25-y4ak7jbd2</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mvskgk6m-qpjddae6g</odePageId>
+          <odeBlockId>block-mvskgm25-y4ak7jbd2</odeBlockId>
+          <odeIdeviceId>idevice-1793219282860-5nseyllxy</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: left;">Referencias</p>
+<p style="text-align: left;">Cámara de Diputados del H. Congreso de la Unión. (2025). Ley Federal de Protección de Datos Personales en Posesión de los Particulares (Última reforma publicada en el Diario Oficial de la Federación el 14 de noviembre de 2025). https://www.diputados.gob.mx/ LeyesBiblio/pdf/LFPDPPP.pdf</p>
+<p style="text-align: left;">Cybersecurity and Infrastructure Security Agency. (2024, 18 de diciembre). Mobile communications best practice guidance. https://cisa.gov/sites/default/files/2024-12/guidance-mobile-communications-best-practices.pdf</p>
+<p style="text-align: left;">Cybersecurity and Infrastructure Security Agency y National Cybersecurity Alliance. (2024). Cybersecurity Awareness Month 2024 toolkit guide. https://cisa.gov/sites/ default/files/2024-09/Cybersecurity-Awareness-Month-2024-Toolkit-Guide.pdf</p>
+<p style="text-align: left;">ENISA identifies ransomware and phishing as leading EU threats. (2025, 2 de octubre). Freevacy. https://www.freevacy.com/news/enisa/ enisa-identifies-ransomware-and-phishing-as-leading-eu-threats/6786</p>
+<p style="text-align: left;">European Union Agency for Cybersecurity. (2025). EU consistently targeted by diverse yet convergent threat groups [Comunicado de prensa]. https://www.enisa.europa.eu/ news/eu-consistently-targeted-by-diverse-yet-convergent-threat-groups</p>
+<p style="text-align: left;">EY México. (2025). Nueva Ley Federal de Protección de Datos Personales en Posesión de los Particulares [Boletín fiscal]. https://www.ey.com/es_mx/technical/ tax/boletines-fiscales/nueva-ley-federal-proteccion-datos-personal-posesion-particulares</p>
+<p style="text-align: left;">Instituto Nacional de Estadística y Geografía. (2025a). Encuesta Nacional sobre Disponibilidad y Uso de Tecnologías de la Información en los Hogares (ENDUTIH) 2024 [Comunicado de prensa]. https://www.inegi.org.mx/contenidos/ saladeprensa/boletines/2025/endutih/ ENDUTIH_24_RR.pdf</p>
+<p style="text-align: left;">Instituto Nacional de Estadística y Geografía. (2025b, 17 de julio). Módulo sobre Ciberacoso (MOCIBA) 2024 [Comunicado de prensa]. https://www.inegi.org.mx/ contenidos/saladeprensa/boletines/ 2025/mociba/MOCIBA2024_RR.pdf</p>
+<p style="text-align: left;">NIST CSF framework. (s. f.). Secureframe. https://secureframe.com/es-es/blog/nist-csf-framework</p>
+<p style="text-align: left;">Phishing dominates EU-wide intrusions, says ENISA. (2025). Infosecurity Magazine. https://www.infosecurity-magazine.com/news/phishing-dominates-euwide/</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1793219282860-5nseyllxy","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: left;\">Referencias</p>\n<p style=\"text-align: left;\">Cámara de Diputados del H. Congreso de la Unión. (2025). Ley Federal de Protección de Datos Personales en Posesión de los Particulares (Última reforma publicada en el Diario Oficial de la Federación el 14 de noviembre de 2025). https://www.diputados.gob.mx/ LeyesBiblio/pdf/LFPDPPP.pdf</p>\n<p style=\"text-align: left;\">Cybersecurity and Infrastructure Security Agency. (2024, 18 de diciembre). Mobile communications best practice guidance. https://cisa.gov/sites/default/files/2024-12/guidance-mobile-communications-best-practices.pdf</p>\n<p style=\"text-align: left;\">Cybersecurity and Infrastructure Security Agency y National Cybersecurity Alliance. (2024). Cybersecurity Awareness Month 2024 toolkit guide. https://cisa.gov/sites/ default/files/2024-09/Cybersecurity-Awareness-Month-2024-Toolkit-Guide.pdf</p>\n<p style=\"text-align: left;\">ENISA identifies ransomware and phishing as leading EU threats. (2025, 2 de octubre). Freevacy. https://www.freevacy.com/news/enisa/ enisa-identifies-ransomware-and-phishing-as-leading-eu-threats/6786</p>\n<p style=\"text-align: left;\">European Union Agency for Cybersecurity. (2025). EU consistently targeted by diverse yet convergent threat groups [Comunicado de prensa]. https://www.enisa.europa.eu/ news/eu-consistently-targeted-by-diverse-yet-convergent-threat-groups</p>\n<p style=\"text-align: left;\">EY México. (2025). Nueva Ley Federal de Protección de Datos Personales en Posesión de los Particulares [Boletín fiscal]. https://www.ey.com/es_mx/technical/ tax/boletines-fiscales/nueva-ley-federal-proteccion-datos-personal-posesion-particulares</p>\n<p style=\"text-align: left;\">Instituto Nacional de Estadística y Geografía. (2025a). Encuesta Nacional sobre Disponibilidad y Uso de Tecnologías de la Información en los Hogares (ENDUTIH) 2024 [Comunicado de prensa]. https://www.inegi.org.mx/contenidos/ saladeprensa/boletines/2025/endutih/ ENDUTIH_24_RR.pdf</p>\n<p style=\"text-align: left;\">Instituto Nacional de Estadística y Geografía. (2025b, 17 de julio). Módulo sobre Ciberacoso (MOCIBA) 2024 [Comunicado de prensa]. https://www.inegi.org.mx/ contenidos/saladeprensa/boletines/ 2025/mociba/MOCIBA2024_RR.pdf</p>\n<p style=\"text-align: left;\">NIST CSF framework. (s. f.). Secureframe. https://secureframe.com/es-es/blog/nist-csf-framework</p>\n<p style=\"text-align: left;\">Phishing dominates EU-wide intrusions, says ENISA. (2025). Infosecurity Magazine. https://www.infosecurity-magazine.com/news/phishing-dominates-euwide/</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
